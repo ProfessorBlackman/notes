@@ -1,0 +1,6 @@
+- **Registry:** Dun & Bradstreet
+- **D-U-N-S number:** 933998786
+- **Organization name:** VERSATEC ENTERPRISE
+- **Organization address:** H/NO 12 Anaji, Full Moon street
+	- Closed To Not Ernesto Fast Food,
+	- Takoradi -Ghana (GH)

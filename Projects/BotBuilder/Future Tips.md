@@ -1,0 +1,3 @@
+- Implement meta embedded signup later
+- update api to support text + native interactive messages
+- implement retry mechanism for outbound replies after the AI finishes processing. Requires a more mature task queue

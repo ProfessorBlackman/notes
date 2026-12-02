@@ -1,0 +1,13 @@
+{
+	"nodes":[
+		{"id":"c6def5fc5b88cbca","x":-720,"y":-320,"width":250,"height":60,"type":"text","text":"Landing Page"},
+		{"id":"5c23d29a5c101df2","x":-860,"y":-160,"width":250,"height":60,"type":"text","text":"Sign up"},
+		{"id":"25bb3ba4e0934dcc","x":-560,"y":-160,"width":250,"height":60,"type":"text","text":"Sign In"},
+		{"id":"66baaf9a5ba2e882","x":-881,"y":-8,"width":250,"height":60,"type":"text","text":"Pricing page"}
+	],
+	"edges":[
+		{"id":"a86b003f38f2d463","fromNode":"c6def5fc5b88cbca","fromSide":"bottom","toNode":"5c23d29a5c101df2","toSide":"top"},
+		{"id":"0f1f266160ab9972","fromNode":"c6def5fc5b88cbca","fromSide":"bottom","toNode":"25bb3ba4e0934dcc","toSide":"top"},
+		{"id":"5ccd61a98be9f997","fromNode":"5c23d29a5c101df2","fromSide":"bottom","toNode":"66baaf9a5ba2e882","toSide":"top"}
+	]
+}

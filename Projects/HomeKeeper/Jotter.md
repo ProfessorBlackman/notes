@@ -1,0 +1,1 @@
+Firebase: IdP denied access. This usually happens when user refuses to grant permission. (auth/user-cancelled).

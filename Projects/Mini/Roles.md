@@ -1,0 +1,17 @@
+- ADMIN
+- BASIC_USER
+- PREMIUM_USER
+- PERSONA
+- SUPER_ADMIN
+- SHORT_USER
+
+
+| ROLE         | PERMISSIONS                                                                                                                                                                        | DESCRIPTION                                                                                                                                                                                                                                         |
+| ------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| ADMIN        | ACCESS_ADMIN, UPGRADE_USER_ACCOUNT, DOWNGRADE_USER_ACCOUNT, ACCESS_USER_ACCOUNT, CRUD_USER                                                                                         | Those with this role are essentially developers working on the platform.                                                                                                                                                                            |
+| BASIC_USER   | SHORTEN_URL, MAKE_QR_CODE, BASIC_METRICS,                                                                                                                                          | Can access all features as listed on the pricing page                                                                                                                                                                                               |
+| PREMIUM_USER | SHORTEN_URL, MAKE_QR_CODE, FULL_METRICS, <br>CUSTOM_SHORT, CUSTOM_DOMAIN, URL_NOTIFY, CUSTOM_AUTH_PAGE, AUTH_URL, CRUD_PERSONA                                                     | I s a higher end user with access to almost everything on the platform except Admin stuff                                                                                                                                                           |
+| PERSONA      | DEFINED BY PREMIUM USER                                                                                                                                                            | This auth entity is meant for granting access to non-registered personnels. So they can perform actions on behalf of the related user. The user will recieve a reccord of their actions on the platform and recieve notifications for major actions |
+| SUPER_ADMIN  | ACCESS_ADMIN, REGISTER_ADMIN, UPGRADE_USER_ACCOUNT, DOWNGRADE_USER_ACCOUNT, ACCESS_USER_ACCOUNT, CRUD_USER, <br>CRUD_ADMIN, IMMORTAL, CRUD_SUPER_ADMIN, CRUD_ROLE, CRUD_PERMISSION | This auth entity is the one true admin of this entire platform. He has the ability to control everything and can't be removed by anyone else                                                                                                        |
+## NB:
+- The role ACCESS_USER_ACCOUNT does not allow it's bearer to enter accounts unauthorized, they will require a permission token or consent from the account owner inorder to access their account.
