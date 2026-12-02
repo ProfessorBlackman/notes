@@ -1,1 +1,15 @@
 .obsidian/
+
+# Per-device Obsidian UI state (high conflict risk)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/graph.json
+.obsidian/workspaces.json
+
+# Trash & caches
+.trash/
+*.mdb
+
+# OS junk
+.DS_Store
+Thumbs.db
